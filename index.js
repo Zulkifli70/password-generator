@@ -114,8 +114,8 @@ function getPassword() {
   }
 
   passOne.textContent = getRandomSevenIndex(len);
-  oneLen.textContent = passOne.textContent.length;
+  oneLen.textContent = "Password Length: " + passOne.textContent.length;
 
   passTwo.textContent = getRandomSevenIndex(len);
-  twoLen.textContent = passTwo.textContent.length;
+  twoLen.textContent = "Password Length: " + passTwo.textContent.length;
 }

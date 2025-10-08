@@ -2,8 +2,77 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: aqua;
+  background-color: #dfe9e2;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+
+p {
+  margin-top: 0.5em;
 }
 
 .card {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  width: 500px;
+  color: white;
+  background-color: rgb(30, 43, 54);
+  padding: 6em 3em;
+  border: 4px solid white;
+  border-radius: 10px;
+}
+
+.green {
+  color: #10b981;
+}
+
+.passwords {
+  width: 100%;
+  display: flex;
+  gap: 2em;
+}
+
+.pass-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+#pass-1,
+#pass-2 {
+  color: #55f991;
+  padding: 0.5em;
+  text-align: center;
+  background-color: #273549;
+  font-size: 1rem;
+}
+
+hr {
+  margin-top: 2em;
+}
+
+#len-1,
+#len-2 {
+  color: #55f991;
+  margin-top: 1em;
+  font-size: 1rem;
+}
+
+button {
+  border: none;
+  padding: 0.75em 1.5em;
+  color: inherit;
+  background-color: #10b981;
+  border-radius: 5px;
+}
+
+.para {
+  color: #d5d4d8;
 }
