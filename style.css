@@ -52,6 +52,13 @@ p {
   text-align: center;
   background-color: #273549;
   font-size: 1rem;
+  border-radius: 5p;
+}
+
+#pass-1:hover,
+#pass-2:hover {
+  background-color: #3e5575;
+  cursor: pointer;
 }
 
 hr {
@@ -71,8 +78,24 @@ button {
   color: inherit;
   background-color: #10b981;
   border-radius: 5px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #0d885f;
 }
 
 .para {
   color: #d5d4d8;
+}
+
+.message {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #4caf50;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 5px;
+  display: none;
 }

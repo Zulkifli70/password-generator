@@ -119,3 +119,16 @@ function getPassword() {
   passTwo.textContent = getRandomSevenIndex(len);
   twoLen.textContent = "Password Length: " + passTwo.textContent.length;
 }
+
+function copy(pass) {
+  let text = pass.innerText;
+
+  navigator.clipboard.writeText(text);
+
+  let message = document.getElementById("message");
+  message.style.display = "block";
+
+  setTimeout(function () {
+    message.style.display = "none";
+  }, 2000);
+}
