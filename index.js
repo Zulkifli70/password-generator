@@ -94,30 +94,24 @@ const characters = [
 
 let passOne = document.getElementById("pass-1");
 let passTwo = document.getElementById("pass-2");
-let oneLen = document.getElementById("len-1");
-let twoLen = document.getElementById("len-2");
 
 function getPassword() {
-  let min = 8;
-  let max = 16;
-  let len = Math.floor(Math.random() * (max - min + 1)) + min;
+  let inputElement = document.getElementById("password-len");
+  let inputValue = inputElement.value;
+  let inputInt = parseInt(inputValue);
 
-  console.log(len);
-
-  function getRandomSevenIndex(len) {
+  function getRandomSevenIndex(inputInt) {
     let password = "";
-    for (let i = 0; i < len; i++) {
+    for (let i = 0; i < inputInt; i++) {
       let getIndex = Math.floor(Math.random() * characters.length);
       password += characters[getIndex];
     }
     return password;
   }
 
-  passOne.textContent = getRandomSevenIndex(len);
-  oneLen.textContent = "Password Length: " + passOne.textContent.length;
+  passOne.textContent = getRandomSevenIndex(inputInt);
 
-  passTwo.textContent = getRandomSevenIndex(len);
-  twoLen.textContent = "Password Length: " + passTwo.textContent.length;
+  passTwo.textContent = getRandomSevenIndex(inputInt);
 }
 
 function copy(pass) {

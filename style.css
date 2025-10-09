@@ -79,6 +79,7 @@ button {
   background-color: #10b981;
   border-radius: 5px;
   font-weight: bold;
+  max-width: 250px;
 }
 
 button:hover {
@@ -98,4 +99,17 @@ button:hover {
   padding: 15px 25px;
   border-radius: 5px;
   display: none;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+#password-len {
+  max-width: 250px;
+  height: 30px;
+  border: none;
+  border-radius: 5px;
 }
