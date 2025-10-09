@@ -43,6 +43,7 @@ p {
   flex: 1;
   display: flex;
   flex-direction: column;
+  max-width: 100%;
 }
 
 #pass-1,
@@ -53,6 +54,7 @@ p {
   background-color: #273549;
   font-size: 1rem;
   border-radius: 5p;
+  max-width: 250px;
 }
 
 #pass-1:hover,
@@ -65,19 +67,12 @@ hr {
   margin-top: 2em;
 }
 
-#len-1,
-#len-2 {
-  color: #55f991;
-  margin-top: 1em;
-  font-size: 1rem;
-}
-
 button {
   border: none;
   padding: 0.75em 1.5em;
   color: inherit;
   background-color: #10b981;
-  border-radius: 5px;
+  border-radius: 0 5px 5px 0;
   font-weight: bold;
   max-width: 250px;
 }
@@ -103,13 +98,13 @@ button:hover {
 
 .form {
   display: flex;
-  flex-direction: column;
-  gap: 1em;
+  align-items: center;
 }
 
 #password-len {
-  max-width: 250px;
-  height: 30px;
+  max-width: 150px;
+  padding: 0 1em;
+  height: 36px;
   border: none;
-  border-radius: 5px;
+  border-radius: 5px 0 0 5px;
 }
